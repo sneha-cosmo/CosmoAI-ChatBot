@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cosmo AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<div class="tooltip">
+  <button class="theme-toggle" onclick="toggleTheme()">🌗</button>
+  <span class="tooltip-text">Toggle theme</span>
+</div>
+
+<div class="chat-container">
+
+  <div class="chat-header">
+    <h1>🤖 Cosmo AI</h1>
+    <p>Your intelligent assistant</p>
+  </div>
+
+  <div class="separator"></div>
+
+  <div class="chat-box" id="chatBox">
+    <div class="bot-msg pop">
+      Hello, I am <strong>Cosmo AI</strong>. How can I help you?
+    </div>
+  </div>
+
+  <div class="input-area">
+    <input
+      id="userInput"
+      type="text"
+      placeholder="Type your message..."
+      onkeydown="if(event.key==='Enter') sendMessage()"
+    />
+    <button onclick="sendMessage()">▶</button>
+  </div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
